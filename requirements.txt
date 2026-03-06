@@ -1,0 +1,26 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch==2.4.0
+torchvision==0.19.0
+
+# Web & API
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+pydantic>=2.0.0
+
+# Image & array processing
+pillow>=10.0.0
+numpy>=1.21.0
+opencv-python-headless>=4.8.0
+
+# Grounding DINO & SAM 2 dependencies
+addict>=2.4.0
+timm>=0.9.0
+transformers==4.28.0
+supervision>=0.22.0
+pycocotools>=2.0.8
+yapf>=0.32.0
+
+-e .
+-e models/sam2
+-e models/grounding_dino
